@@ -1,0 +1,17 @@
+[33mcommit 9e5f4be60702b05711e917624615988a109cb888[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Isa Torres <isabella.torres713@pascualbravo.edu.co>
+Date:   Fri Apr 10 14:57:21 2026 -0500
+
+    waos
+
+[33mcommit 2808bba154cf316045523abbdbaa6cbe155ccdfe[m
+Author: Isa Torres <isabella.torres713@pascualbravo.edu.co>
+Date:   Fri Apr 10 14:54:21 2026 -0500
+
+    agregando six seveen
+
+[33mcommit 0274571c86c8a4217b169d70be7e792f3fc29c15[m
+Author: Isa Torres <isabella.torres713@pascualbravo.edu.co>
+Date:   Fri Apr 10 14:49:31 2026 -0500
+
+    Iniciando proyecto
